@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+           *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+
+        }
+        html,body{
+            width: 100%;
+            height: 100%;
+        }
+        main{
+            width: 100%;
+            height: 100%;
+            background-color: black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .card{
+            width: 500px;
+            /* height: 300px; */
+            background-color: white;
+            padding: 30px 30px;
+        }
+        .card .outer{
+            width: 100%;
+            height: 25px;
+            background-color: gray;
+            border-radius: 50px;
+        }
+        .card p{
+            text-align: center;
+            margin-bottom: 15px;
+            font-size: 25px;
+            text-transform: capitalize;
+            line-height: 26px;
+            font-weight: 600;
+        }
+        .card span{
+            color: royalblue;
+        }
+        .outer .inner{
+            height: 100%;
+            width: 0%;
+            background-color: green;
+            border-radius: 50px;
+        }
+        .bottom{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 15px;
+        }
+        .bottom .btn{
+            padding: 10px 20px;
+            border: none;
+            border: 1px solid black;
+            transition: all linear 0.5s;
+            text-transform: capitalize;
+            letter-spacing: 1px;
+            font-weight: 700;
+        }
+        .btn:active{
+            background-color: royalblue;
+            outline: none;
+            /* rotate: 360deg; */
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="card">
+            <p>Download the Hindi song mode <span>audio.Mp4</span></p>
+             <div class="outer">
+                <div class="inner"></div>
+             </div>
+             <div class="bottom">
+                <h1>0%</h1>
+                <button class="btn">Download</button>
+             </div>
+        </div>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
